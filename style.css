@@ -127,7 +127,6 @@ body {
 .hero-description {
     color: #5F5F5F;
     font-size: medium;
-    font-weight: 400;
     margin-bottom: 30px;
     width: 600px;
 }
@@ -229,10 +228,12 @@ body {
     font-weight: 700;
 }
 
+
+
+/* SECTION 3 */
 .section3 {
     background-color: #F0EFEB;
     padding-top: 5rem;
-    height: 1150px;
 }
 
 .sec3-monkey {
@@ -333,4 +334,141 @@ body {
     border-radius: 12px;
     background-color: #EF6024;
     text-decoration: none;
+}
+
+
+
+
+
+/* SECTION 5 */
+.sec5-container {
+    background-color: #F0EFEB;
+
+
+}
+
+.sec5-snake {
+    top: 10px;
+    right: 0;
+    height: 150px;
+}
+
+.sec5-imageContainer {
+    height: fit-content;
+    width: fit-content;
+}
+
+.sec5-boy {
+    height: 570px;
+    width: 490px;
+}
+
+.sec5-alligator {
+    height: 310px;
+    bottom: 50px;
+    right: 10px;
+}
+
+.sec5-contentContainer {
+    width: fit-content;
+}
+
+.sec5-bar-title {
+    font-size: 18px;
+    color: #343434;
+    font-weight: bold;
+}
+
+.sec5-outerBar {
+    height: 10px;
+    outline-offset: 5px;
+    outline: 2px solid rgba(0, 0, 0, 0.2);
+}
+
+.sec5-innerBar1 {
+    background-color: #A5BE25;
+    width: 90%;
+}
+
+.sec5-innerBar2 {
+    background-color: #F9B001;
+}
+
+
+
+
+/* SECTION 6 */
+
+.sec6-container {
+    margin-bottom: 50px;
+}
+
+.sec6-tree {
+    top: 100px;
+    left: 0;
+    height: 120px;
+}
+
+.sec6-blackCat {
+    height: 250px;
+    top: 80px;
+    right: 0;
+}
+
+.sec6-imgText {
+    background-color: #A4BC2E;
+    top: 10px;
+    right: 45px;
+}
+
+.sec6-cardContainer {
+    height: 500px;
+    width: 450px;
+}
+
+.sec6-cardContent {
+    height: 264px;
+    width: 330px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    top: 200px;
+}
+
+.sec6-card-date {
+    background-color: #F9B001;
+    height: 80px;
+    width: 56px;
+    bottom: 216px;
+    right: 32px;
+    font-size: 32px;
+}
+
+.sec6-card-innerDate {
+    background-color: #F15F25;
+    height: 32px;
+    font-size: 15px;
+}
+
+.sec6-card-price {
+    color: #F15F25;
+    font-size: 16px;
+}
+
+.sec6-card-title {
+    color: #343434;
+    font-size: 26px;
+}
+
+.sec6-card-description {
+    color: #5F5F5F;
+    font-size: 16px;
+}
+
+.sec6-card-venue {
+    color: #343434;
+    font-size: 16px;
+}
+
+.sec6-card-venueInner {
+    color: #F15F25;
+    font-size: 16px;
 }
