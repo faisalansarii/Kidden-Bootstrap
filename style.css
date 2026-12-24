@@ -473,6 +473,11 @@ body {
     font-size: 16px;
 }
 
+
+
+
+/* SECTION 7 */
+
 .sec7-container {
     background-color: #F0EFEB;
     height: 900px;
@@ -503,4 +508,13 @@ body {
     color: #F15F25;
     font-size: 16px;
     
+}
+
+
+
+
+/* SECTION  8 */
+
+.sec8-container {
+    height: 900px;
 }
