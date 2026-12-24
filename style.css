@@ -242,7 +242,7 @@ body {
 
 .sec3-grid-container {
     height: fit-content;
-    width: 80%;
+    width: 1600px;
 }
 
 .sec3-card {
@@ -411,7 +411,7 @@ body {
 
 .sec6-blackCat {
     height: 250px;
-    top: 80px;
+    top: 40px;
     right: 0;
 }
 
@@ -471,4 +471,36 @@ body {
 .sec6-card-venueInner {
     color: #F15F25;
     font-size: 16px;
+}
+
+.sec7-container {
+    background-color: #F0EFEB;
+    height: 900px;
+}
+
+.sec7-card {
+    height: 380px;
+    width: 270px;
+}
+
+.sec7-faceImg {
+    height: 320px;
+}
+
+.sec7-contentContainer {
+    background-image: url("https://wp.dynamiclayers.net/kidden/wp-content/uploads/sites/32/2024/08/service-bg.png");
+    height: 140px;
+    width: 270px;
+    bottom: 0;
+}
+
+.sec7-card-name {
+    color: #343434;
+    font-size: 22px;
+}
+
+.sec7-card-designation {
+    color: #F15F25;
+    font-size: 16px;
+    
 }
