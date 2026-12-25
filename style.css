@@ -485,7 +485,6 @@ body {
 
 .sec7-card {
     height: 380px;
-    width: 270px;
 }
 
 .sec7-faceImg {
@@ -507,7 +506,11 @@ body {
 .sec7-card-designation {
     color: #F15F25;
     font-size: 16px;
-    
+}
+
+.sec8-card-description {
+    font-size: 20px;
+    color: #343434;
 }
 
 
@@ -517,4 +520,23 @@ body {
 
 .sec8-container {
     height: 900px;
+}
+
+.sec8-card-container {
+    height: 560px;
+    width: 1228px;
+}
+
+.sec8-card-bgImg {
+    height: 460px;
+    width: 380px;
+}
+
+.sec8-card-content {
+    top: 24px;
+}
+
+.sec8-card-faceImg {
+    height: 70px;
+    width: 70px;
 }
