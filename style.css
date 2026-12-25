@@ -540,3 +540,91 @@ body {
     height: 70px;
     width: 70px;
 }
+
+
+
+
+/* SECTION 9 */
+
+.sec9-bgImg {
+    height: 600px;
+    width: 1200px;
+}
+
+.sec9-content {
+    height: 520px;
+    width: 1200px;
+}
+
+.sec9-bgShape {
+    top: 384px;
+    width: 1200px;
+}
+
+.sec9-horse {
+    height: 240px;
+    width: 304px;
+    left: 60px;
+    bottom: 20px;
+}
+
+.sec9-train {
+    height: 240px;
+    width: 304px;
+    right: 60px;
+    bottom: 20px;
+}
+
+
+.sec10-bearImg {
+    height: 160px;
+    top: 100px;
+    left: 0;
+}
+
+.sec10-treeImg {
+    height: 120px;
+    top: 80px;
+    right: 0;
+}
+
+.sec10-card {
+    height: 535px;
+    width: 390px;
+}
+
+.sec10-cardImg-wrapper {
+    height: 270px;
+    width: 370px;
+}
+
+.sec10-card-topLink {
+    background-color: #EF6024;
+    top: 10px;
+    right: 40px;
+    font-size: 14px;
+}
+
+.sec10-card-content {
+    height: 310px;
+    width: 330px;
+    top: 210px;
+    padding: 0 34px 0 34px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.sec10-card-title {
+    color: #343434;
+    font-size: 24px;
+    letter-spacing: -1px;
+}
+
+.sec10-card-description {
+    color: #5F5F5F;
+    font-size: 18px;
+}
+
+.sec10-card-readMore {
+    color: #343434;
+    font-size: 16px;
+}
